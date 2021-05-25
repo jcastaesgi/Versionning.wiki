@@ -15,15 +15,14 @@ git branch -d localBranchName
 git push origin --delete remoteBranchName
 
 ### ## Cmder
-cd <projet>
-git init
-git remote add origin <ulr master repo git>
-####    OU   ####
-git clone <url du projet ou repo github> <dossier local> (pas besoin de git init)
+- cd `projet_name`
+- git init
+- git remote add origin `url master repo git`
+- git clone `<url du projet ou repo github>` `<dossier local>` (pas besoin de git init)
 
-git checkout <branche>
+git checkout `<branche>`
 modifications
-git add . (plusieurs fichiers) ou git add <fichier> | | tracker le fichier
+git add . (plusieurs fichiers) ou git add `<fichier>` (tracker le fichier)
 git commit -m "commentaire du commit"
 git push origin <ma_branche>
 
