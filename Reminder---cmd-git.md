@@ -15,35 +15,34 @@ git branch -d localBranchName
 git push origin --delete remoteBranchName
 
 ### ## Cmder
-- cd `projet_name`
-- git init
-- git remote add origin `url master repo git`
-- git clone `<url du projet ou repo github>` `<dossier local>` (pas besoin de git init)
+* cd `projet_name`
+* git init
+* git remote add origin `url master repo git`
+* git clone `<url du projet ou repo github>` `<dossier local>` (pas besoin de git init)
+* git checkout `<branche>`
 
-git checkout `<branche>`
-modifications
-git add . (plusieurs fichiers) ou git add `<fichier>` (tracker le fichier)
-git commit -m "commentaire du commit"
-git push origin <ma_branche>
+- modifications des fichiers :
+
+*  git add `.` (plusieurs fichiers) ou git add `<fichier>` (tracker le fichier)
+* git commit -m `"commentaire du commit"`
+* git push origin `<ma_branche>`
 
 Sur GitHub :
-pull request :
-base : dev
-compare : ma_branche
-create pull request
-check si modif ok
-merge pull request : un commit
-Squash and merge : plusieurs commit  + confirm
+- pull request :
+- base : dev
+- compare : ma_branche
+- create pull request
+- check si modif ok
+- merge pull request : un commit
+- Squash and merge : plusieurs commit  + confirm
 
 dev -> master : MEP (mise en prod) <fichiers>
 
 git reset-hard : annule le dernier commit
 
 Le README.MD (Présentation du projet sur GitHub) : (langage markdown)
-# : TITRE
-## : SOUS TITRE ECT..
 Pas de symbole pour le texte / commentaire
-``` : code bloc (ALTGR + 7)
+code bloc (ALTGR + 7)
 https://guides.github.com/pdfs/markdown-cheatsheet-online.pdf
 
 
